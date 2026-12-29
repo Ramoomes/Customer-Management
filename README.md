@@ -115,3 +115,7 @@ npm test
 This is a frontend portfolio project focused on product thinking, workflow design, responsive UI, and reliable browser-side behavior. It intentionally does not include authentication, a backend, a shared database, real email/SMS delivery, payments, staff roles, or calendar integrations.
 
 Those services would be the next step for a production multi-user version, but they are not required to demonstrate the core lead-management workflow.
+
+## Asset library for maintainers
+
+Authorized project maintainers should consult the [Echo Unified Asset Library](https://github.com/Ramoomes/Echo/tree/feature/unified-asset-library/asset-library) (private; project filter: `Customer-Management`) before creating new reusable design material. This catalogue distinguishes verified storage from design approval. Existing build assets remain in this repository; private Drive identifiers are never published here.
